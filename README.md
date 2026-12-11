@@ -18,12 +18,12 @@
 ### 최근 포스팅
 
 <!-- BLOG-POST-LIST:START -->
+<sup>[사람이 코드를 읽지 않게 되는 날, 우리는 무엇을 리뷰해야 하는가](https://evan-moon.github.io/2026/12/11/code-review-when-humans-stop-reading/)</sup><br/>
 <sup>[Does Adopting AI Really Make Teams Faster?](https://evan-moon.github.io/2026/10/12/does-ai-make-teams-faster/en/)</sup><br/>
 <sup>[AI를 도입하면 팀은 정말 빨라질까](https://evan-moon.github.io/2026/10/12/does-ai-make-teams-faster/)</sup><br/>
 <sup>[Why Can&#39;t Claude Compute the Weather?](https://evan-moon.github.io/2026/10/03/why-claude-cannot-compute-weather/en/)</sup><br/>
 <sup>[클로드는 왜 날씨를 계산하지 못할까](https://evan-moon.github.io/2026/10/03/why-claude-cannot-compute-weather/)</sup><br/>
-<sup>[On Properly Defining Ambiguous Problems](https://evan-moon.github.io/2026/09/24/defining-ambiguous-problems/en/)</sup><br/>
-<sup>[애매한 문제를 제대로 정의한다는 것](https://evan-moon.github.io/2026/09/24/defining-ambiguous-problems/)</sup><br/><!-- BLOG-POST-LIST:END -->
+<sup>[On Properly Defining Ambiguous Problems](https://evan-moon.github.io/2026/09/24/defining-ambiguous-problems/en/)</sup><br/><!-- BLOG-POST-LIST:END -->
 
 ### Youtube
 <sup>[2023 NE(O)RDINARY | 시장에서 살아남는 개발자 되기](https://youtu.be/BuU7JVune-s?si=8YOIt54_1IPaUSyj)</sup><br/>
